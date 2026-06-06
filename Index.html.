@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Location de Voiture Fès</title>
+<style>
+body{
+font-family:Arial,sans-serif;
+margin:0;
+padding:0;
+background:#f5f5f5;
+}
+header{
+background:#000;
+color:white;
+text-align:center;
+padding:30px;
+}
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+padding:20px;
+}
+.car{
+background:white;
+padding:15px;
+margin:10px 0;
+border-radius:10px;
+box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+.whatsapp{
+display:inline-block;
+background:#25D366;
+color:white;
+padding:12px 20px;
+text-decoration:none;
+border-radius:5px;
+}
+footer{
+background:#000;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:20px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Location de Voiture Fès</h1>
+<h2>كراء السيارات بمدينة فاس</h2>
+<p>📞 0669874839</p>
+</header>
+
+<div class="container">
+
+<h2>Nos Véhicules | سياراتنا</h2>
+
+<div class="car">Clio 5 - 400 DH/Jour</div>
+<div class="car">Opel Corsa - 400 DH/Jour</div>
+<div class="car">Seat Ibiza - 400 DH/Jour</div>
+<div class="car">Dacia Logan - 400 DH/Jour</div>
+<div class="car">Peugeot 208 - 400 DH/Jour</div>
+<div class="car">Hyundai i20 - 400 DH/Jour</div>
+<div class="car">Hyundai Accent - 400 DH/Jour</div>
+<div class="car">Chery Tiggo 4 Pro - 600 DH/Jour</div>
+<div class="car">Hyundai Creta - 700 DH/Jour</div>
+<div class="car">Hyundai Tucson - 800 DH/Jour</div>
+<div class="car">Golf 8 - 1000 DH/Jour</div>
+<div class="car">Touareg - 1800 DH/Jour</div>
+
+<h2>Réservation | الحجز</h2>
+
+<a class="whatsapp" href="https://wa.me/212669874839">
+Réserver sur WhatsApp
+</a>
+
+</div>
+
+<footer>
+© Location de Voiture Fès
+</footer>
+
+</body>
+</html>
